@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: tsfm-evalharness
+Version: 0.1.0
+Summary: Unified embedding extraction harness for Time Series Foundation Models
+Requires-Python: >=3.10
+Requires-Dist: torch>=2.2
+Requires-Dist: transformers>=4.40
+Requires-Dist: huggingface_hub>=0.22
+Requires-Dist: numpy>=1.24
+Provides-Extra: patchtst
+Requires-Dist: transformers>=4.40; extra == "patchtst"
+Provides-Extra: chronos2
+Requires-Dist: chronos-forecasting>=2.0; extra == "chronos2"
+Provides-Extra: timesfm
+Requires-Dist: transformers>=4.52; extra == "timesfm"
+Provides-Extra: sundial
+Requires-Dist: transformers>=4.40; extra == "sundial"
+Provides-Extra: moirai
+Requires-Dist: uni2ts; extra == "moirai"
+Provides-Extra: tirex
+Requires-Dist: tirex-ts; extra == "tirex"
+Provides-Extra: toto
+Provides-Extra: all
+Requires-Dist: chronos-forecasting>=2.0; extra == "all"
+Requires-Dist: uni2ts; extra == "all"
+Requires-Dist: tirex-ts; extra == "all"
+Requires-Dist: transformers>=4.52; extra == "all"
